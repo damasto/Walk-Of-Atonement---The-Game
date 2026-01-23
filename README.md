@@ -1,5 +1,5 @@
 # Walk of Atonement game - WOA
-[Free yourself from sin!](https://damasto.github.io/WOA-Game/)
+[Free yourself from sin!](https://damasto.github.io/Walk-Of-Atonement---The-Game/)
 ---
 ![]("./images/favicon.webp")
 
@@ -114,5 +114,5 @@ Add another game screen where to hit a button x-times will cause an explosion.
 
 -[Trello](https://trello.com/invite/b/67be0732aec5d81c6569eabb/ATTI26b2e7442ae856844c203f5300d7e737240A39CD/walk-of-atonement)
 -[Slides](https://docs.google.com/presentation/d/1KirJJx6jDbnbtDB6vTFldvawZvKBKKQk3TN8c57hMBA/edit?usp=sharing)
--[Github-repository](https://github.com/damasto/WOA-Game)
--[Deployment](https://damasto.github.io/WOA-Game/)
+-[Github-repository](https://github.com/damasto/Walk-Of-Atonement---The-Game)
+-[Deployment](https://damasto.github.io/Walk-Of-Atonement---The-Game/)
